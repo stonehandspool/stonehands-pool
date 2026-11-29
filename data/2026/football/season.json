@@ -1856,10 +1856,10 @@
         "homeTeam": "LA",
         "time": "2026-11-26T01:00:00.000Z",
         "gameInfo": "Wed, Nov 25, 8:00 PM ET - Inglewood, CA",
-        "awayScore": 0,
-        "homeScore": 0,
-        "winner": "",
-        "evaluated": false
+        "awayScore": 13,
+        "homeScore": 26,
+        "winner": "LA",
+        "evaluated": true
       },
       {
         "matchupId": "matchup_2",
@@ -1867,10 +1867,10 @@
         "homeTeam": "DET",
         "time": "2026-11-26T18:00:00.000Z",
         "gameInfo": "Thu, Nov 26, 1:00 PM ET - Detroit, MI",
-        "awayScore": 0,
-        "homeScore": 0,
-        "winner": "",
-        "evaluated": false
+        "awayScore": 39,
+        "homeScore": 35,
+        "winner": "CHI",
+        "evaluated": true
       },
       {
         "matchupId": "matchup_3",
@@ -1878,10 +1878,10 @@
         "homeTeam": "DAL",
         "time": "2026-11-26T21:30:00.000Z",
         "gameInfo": "Thu, Nov 26, 4:30 PM ET - Arlington, TX",
-        "awayScore": 0,
-        "homeScore": 0,
-        "winner": "",
-        "evaluated": false
+        "awayScore": 39,
+        "homeScore": 38,
+        "winner": "PHI",
+        "evaluated": true
       },
       {
         "matchupId": "matchup_4",
@@ -1889,10 +1889,10 @@
         "homeTeam": "BUF",
         "time": "2026-11-27T01:20:00.000Z",
         "gameInfo": "Thu, Nov 26, 8:20 PM ET - Orchard Park, NY",
-        "awayScore": 0,
-        "homeScore": 0,
-        "winner": "",
-        "evaluated": false
+        "awayScore": 10,
+        "homeScore": 13,
+        "winner": "BUF",
+        "evaluated": true
       },
       {
         "matchupId": "matchup_5",
@@ -1900,24 +1900,13 @@
         "homeTeam": "PIT",
         "time": "2026-11-27T20:00:00.000Z",
         "gameInfo": "Fri, Nov 27, 3:00 PM ET - Pittsburgh, PA",
-        "awayScore": 0,
-        "homeScore": 0,
-        "winner": "",
-        "evaluated": false
+        "awayScore": 5,
+        "homeScore": 27,
+        "winner": "PIT",
+        "evaluated": true
       },
       {
         "matchupId": "matchup_6",
-        "awayTeam": "LV",
-        "homeTeam": "CLE",
-        "time": "2026-11-29T18:00:00.000Z",
-        "gameInfo": "Sun, Nov 29, 1:00 PM ET - Cleveland, OH",
-        "awayScore": 0,
-        "homeScore": 0,
-        "winner": "",
-        "evaluated": false
-      },
-      {
-        "matchupId": "matchup_7",
         "awayTeam": "NYG",
         "homeTeam": "IND",
         "time": "2026-11-29T18:00:00.000Z",
@@ -1928,7 +1917,7 @@
         "evaluated": false
       },
       {
-        "matchupId": "matchup_8",
+        "matchupId": "matchup_7",
         "awayTeam": "ATL",
         "homeTeam": "MIN",
         "time": "2026-11-29T18:00:00.000Z",
@@ -1939,7 +1928,7 @@
         "evaluated": false
       },
       {
-        "matchupId": "matchup_9",
+        "matchupId": "matchup_8",
         "awayTeam": "BAL",
         "homeTeam": "HOU",
         "time": "2026-11-29T18:00:00.000Z",
@@ -1950,7 +1939,7 @@
         "evaluated": false
       },
       {
-        "matchupId": "matchup_10",
+        "matchupId": "matchup_9",
         "awayTeam": "NO",
         "homeTeam": "CIN",
         "time": "2026-11-29T18:00:00.000Z",
@@ -1961,7 +1950,7 @@
         "evaluated": false
       },
       {
-        "matchupId": "matchup_11",
+        "matchupId": "matchup_10",
         "awayTeam": "NYJ",
         "homeTeam": "MIA",
         "time": "2026-11-29T18:00:00.000Z",
@@ -1972,11 +1961,22 @@
         "evaluated": false
       },
       {
-        "matchupId": "matchup_12",
+        "matchupId": "matchup_11",
         "awayTeam": "TEN",
         "homeTeam": "JAC",
         "time": "2026-11-29T21:05:00.000Z",
         "gameInfo": "Sun, Nov 29, 4:05 PM ET - Jacksonville, FL",
+        "awayScore": 0,
+        "homeScore": 0,
+        "winner": "",
+        "evaluated": false
+      },
+      {
+        "matchupId": "matchup_12",
+        "awayTeam": "NE",
+        "homeTeam": "LAC",
+        "time": "2026-11-29T21:05:00.000Z",
+        "gameInfo": "Sun, Nov 29, 4:05 PM ET - Inglewood, CA",
         "awayScore": 0,
         "homeScore": 0,
         "winner": "",
@@ -2006,10 +2006,10 @@
       },
       {
         "matchupId": "matchup_15",
-        "awayTeam": "NE",
-        "homeTeam": "LAC",
-        "time": "2026-11-30T01:20:00.000Z",
-        "gameInfo": "Sun, Nov 29, 8:20 PM ET - Inglewood, CA",
+        "awayTeam": "LV",
+        "homeTeam": "CLE",
+        "time": "2026-11-29T18:00:00.000Z",
+        "gameInfo": "Sun, Nov 29, 1:00 PM ET - Cleveland, OH",
         "awayScore": 0,
         "homeScore": 0,
         "winner": "",
