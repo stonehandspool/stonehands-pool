@@ -41,6 +41,9 @@ function ConfidenceCard(props: ConfidenceCardProps) {
   const { wins: homeWins, losses: homeLosses, ties: homeTies, teamName: homeName } = homeTeamInfo;
   const { wins: awayWins, losses: awayLosses, ties: awayTies, teamName: awayName } = awayTeamInfo;
 
+  // console.log('!!! matchupInfo', matchupInfo);
+  console.log('!!! priorTeam', priorTeam, chosenTeam, homeTeam, awayTeam);
+
   // If the user has previously submitted, select that radio button
   if (priorTeam !== chosenTeam) {
     setChosenTeam(priorTeam);

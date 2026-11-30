@@ -73,10 +73,14 @@ function ConfidencePicks(props: ConfidencePickProps) {
         </div>
       )}
       <div className="columns is-multiline">
-        {weekInfo.map(matchup => {
+        {weekInfo.map((matchup, index) => {
           const { matchupId, time } = matchup;
+          console.log('!!! index', index);
+          console.log('!!! matchupInfo', matchup.matchupId, matchup.homeTeam, matchup.awayTeam);
+          console.log('!!! currentChoices, ', currentChoices);
           const matchupChoices = currentChoices.find(match => match.matchupId === matchupId)!;
           const selectedNumbers = currentChoices.map(match => match.confidence);
+          console.log('!!! priorPicks', matchupChoices.matchupId, matchupChoices.team);
           const { team, confidence } = matchupChoices;
           return (
             <div

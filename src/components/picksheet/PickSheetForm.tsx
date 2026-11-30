@@ -255,6 +255,7 @@ function PickSheetForm(props: PickSheetFormProps) {
         const picksFromDB = data[0].submission_data as PicksheetData;
         const prevTimesUpdated = data[0].times_updated as number;
         const prevTiebreaker = picksFromDB.tiebreaker?.toString() ?? '';
+        console.log('!!!picksfromDB', picksFromDB);
 
         // Set the prior picks and confidences
         setConfidencePicks(picksFromDB.confidencePicks);

@@ -63,6 +63,23 @@ if (!isSubmissionsLocked) {
         // Users have been filling out their picksheet after the start of the thurs game, so we need to get that incorrect submission if it occurs
         const originalPicks = pickData;
         const databasePicks = data[updatedPickIndex];
+
+        // Hopefully this never is needed again, but if I accidentally changed the order of the picksheet after picks have been made, this should fix it
+        // const inCorrectOrder = [];
+        // weekData.matchups.forEach(matchup => {
+        //   const { matchupId, homeTeam, awayTeam } = matchup;
+        //   const userChoice = databasePicks.submission_data.confidencePicks.find(
+        //     p => p.team === homeTeam || p.team === awayTeam
+        //   );
+        //   if (userChoice) {
+        //     inCorrectOrder.push({ team: userChoice.team, matchupId, confidence: userChoice.confidence });
+        //   } else {
+        //     inCorrectOrder.push({ team: null, matchupId, confidence: null });
+        //   }
+        // });
+
+        // databasePicks.submission_data.confidencePicks = inCorrectOrder;
+
         databasePicks.submission_data.confidencePicks.map(dbPick => {
           const { matchupId, team, confidence } = dbPick;
           const originalPickForGame = originalPicks.submission_data.confidencePicks.find(
@@ -256,7 +273,7 @@ for (; i < len; i++) {
 
   // First, evaluate all of the confidence pool picks
   weekData.matchups.forEach(matchup => {
-    const { winner, evaluated } = matchup;
+    const { winner, homeTeam, awayTeam, evaluated } = matchup;
     // If we haven't evaluated this matchup yet and the game is actually finished
     if (!evaluated && winner !== '') {
       // Before we evaluate, we change any missed picksheets based off odds (high points have much lower odds)
@@ -293,6 +310,10 @@ for (; i < len; i++) {
           weekData.matchups.length
         );
         confidence = submissionInfo.confidencePicks[matchIndex].confidence;
+      }
+      if (team !== homeTeam && team !== awayTeam) {
+        console.log('!!! INVALID SUBMISSION from:', `${submissionInfo.firstName} ${submissionInfo.lastName}`);
+        process.exit(0);
       }
       if (winner === team) {
         weeklyWins++;
