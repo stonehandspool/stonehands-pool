@@ -18,7 +18,7 @@ export const CURRENT_YEAR: string = '2026';
 export const CURRENT_WEEK_CUTOFF_TIME = new Date('2026-12-13T18:00:00.000Z');
 // This is whatever the last scheduled game is in a given week
 // This is used to tell the users what game they should be predicting the total final score of for a week
-export const CURRENT_WEEK_FINAL_GAME: string = 'DAL @ SEA';
+export const CURRENT_WEEK_FINAL_GAME: string = 'PIT @ JAC';
 export const PREV_WEEK_FINAL_GAME: string = 'DAL @ SEA';
 // This should be updated every Tuesday morning with the total score of the game above
 // This is used to determine the tiebreaker for the weekly standings
