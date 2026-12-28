@@ -1371,7 +1371,7 @@
       "created_at": "2026-12-23T14:39:06.010796+00:00",
       "user_id": "1f5c6189-2ec0-4e3b-a444-84e5c5de3c2f",
       "week": 16,
-      "times_updated": 2,
+      "times_updated": 3,
       "submission_data": {
         "userId": "1f5c6189-2ec0-4e3b-a444-84e5c5de3c2f",
         "lastName": "Difiore",
@@ -1436,12 +1436,12 @@
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 4
+            "confidence": 13
           },
           {
-            "team": "NE",
+            "team": "NYJ",
             "matchupId": "matchup_11",
-            "confidence": 13
+            "confidence": 4
           },
           {
             "team": "NO",
@@ -3471,7 +3471,7 @@
       "created_at": "2026-12-23T19:22:33.487892+00:00",
       "user_id": "e132281b-062d-405b-8fe2-293150c6e326",
       "week": 16,
-      "times_updated": 0,
+      "times_updated": 1,
       "submission_data": {
         "userId": "e132281b-062d-405b-8fe2-293150c6e326",
         "lastName": "Mcgrath",
@@ -3529,9 +3529,9 @@
             "confidence": 8
           },
           {
-            "team": "BAL",
+            "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": 3
+            "confidence": 7
           },
           {
             "team": "TB",
@@ -3541,7 +3541,7 @@
           {
             "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": 7
+            "confidence": 9
           },
           {
             "team": "NO",
@@ -3549,7 +3549,7 @@
             "confidence": 16
           },
           {
-            "team": "TEN",
+            "team": "LV",
             "matchupId": "matchup_13",
             "confidence": 6
           },
@@ -3566,7 +3566,7 @@
           {
             "team": "NYG",
             "matchupId": "matchup_16",
-            "confidence": 9
+            "confidence": 3
           }
         ]
       }
@@ -4206,7 +4206,7 @@
       "created_at": "2026-12-23T22:23:52.60744+00:00",
       "user_id": "dac48951-5b5c-48c9-b68f-c8b622c9ad40",
       "week": 16,
-      "times_updated": 0,
+      "times_updated": 1,
       "submission_data": {
         "userId": "dac48951-5b5c-48c9-b68f-c8b622c9ad40",
         "lastName": "McCrudden",
@@ -4261,7 +4261,7 @@
           {
             "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": 5
+            "confidence": 8
           },
           {
             "team": "CLE",
@@ -4286,12 +4286,12 @@
           {
             "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": 4
+            "confidence": 5
           },
           {
             "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": 8
+            "confidence": 4
           },
           {
             "team": "JAC",
@@ -4941,7 +4941,7 @@
       "created_at": "2026-12-23T23:47:01.516274+00:00",
       "user_id": "81dfed50-3ad4-4d85-9af2-0286b9d23f9e",
       "week": 16,
-      "times_updated": 2,
+      "times_updated": 6,
       "submission_data": {
         "userId": "81dfed50-3ad4-4d85-9af2-0286b9d23f9e",
         "lastName": "Bussinelli",
@@ -4991,12 +4991,12 @@
           {
             "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": 9
+            "confidence": 7
           },
           {
             "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": 11
+            "confidence": 9
           },
           {
             "team": "BAL",
@@ -5006,12 +5006,12 @@
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 6
+            "confidence": 11
           },
           {
-            "team": "NYJ",
+            "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": 2
+            "confidence": 6
           },
           {
             "team": "NO",
@@ -5024,14 +5024,14 @@
             "confidence": 5
           },
           {
-            "team": "SF",
+            "team": "KC",
             "matchupId": "matchup_14",
-            "confidence": 7
+            "confidence": 4
           },
           {
             "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": 4
+            "confidence": 2
           },
           {
             "team": "DET",
@@ -5886,21 +5886,21 @@
       "created_at": "2026-12-23T12:23:24.820503+00:00",
       "user_id": "2d8ab3f1-5791-4386-8132-475ed9aae7d1",
       "week": 16,
-      "times_updated": 3,
+      "times_updated": 10,
       "submission_data": {
         "userId": "2d8ab3f1-5791-4386-8132-475ed9aae7d1",
         "lastName": "Rudberg",
         "username": "jlrudberg1",
         "firstName": "Jayne",
-        "marginPick": "CLE",
+        "marginPick": "LV",
         "tiebreaker": 37,
         "survivorPick": null,
         "highFivePicks": [
           "JAC",
           "MIN",
           "DET",
-          "CLE",
-          "CHI"
+          "CHI",
+          "LV"
         ],
         "confidencePicks": [
           {
@@ -5941,37 +5941,37 @@
           {
             "team": "MIA",
             "matchupId": "matchup_8",
-            "confidence": 3
+            "confidence": 9
           },
           {
             "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": 14
+            "confidence": 10
           },
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 9
+            "confidence": 5
           },
           {
             "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": 4
+            "confidence": 1
           },
           {
             "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": 1
+            "confidence": 3
           },
           {
             "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": 10
+            "confidence": 14
           },
           {
             "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": 5
+            "confidence": 4
           },
           {
             "team": "JAC",
@@ -5991,7 +5991,7 @@
       "created_at": "2026-12-24T00:24:01.851201+00:00",
       "user_id": "e8f23733-73fa-40ca-bb8a-1ecbcd9ad892",
       "week": 16,
-      "times_updated": 3,
+      "times_updated": 4,
       "submission_data": {
         "userId": "e8f23733-73fa-40ca-bb8a-1ecbcd9ad892",
         "lastName": "Reardon",
@@ -6001,11 +6001,11 @@
         "tiebreaker": 32,
         "survivorPick": null,
         "highFivePicks": [
-          "CIN",
           "MIN",
           "CAR",
           "JAC",
-          "CHI"
+          "CHI",
+          "DET"
         ],
         "confidencePicks": [
           {
@@ -6031,7 +6031,7 @@
           {
             "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": 2
+            "confidence": 6
           },
           {
             "team": "MIN",
@@ -6046,17 +6046,17 @@
           {
             "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": 6
+            "confidence": 2
           },
           {
             "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": 5
+            "confidence": 7
           },
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 7
+            "confidence": 10
           },
           {
             "team": "NE",
@@ -6071,7 +6071,7 @@
           {
             "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": 10
+            "confidence": 5
           },
           {
             "team": "SF",
@@ -7251,17 +7251,21 @@
       "created_at": "2026-12-24T14:43:34.339578+00:00",
       "user_id": "f28d9541-88e0-4a2f-acde-cceb3ad0e2cc",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 3,
       "submission_data": {
         "userId": "f28d9541-88e0-4a2f-acde-cceb3ad0e2cc",
         "lastName": "Heotzler",
         "username": "JefferJ17",
         "firstName": "Jeff",
-        "marginPick": null,
-        "tiebreaker": null,
+        "marginPick": "LV",
+        "tiebreaker": 55,
         "survivorPick": null,
         "highFivePicks": [
-          "HOU"
+          "HOU",
+          "LAC",
+          "CLE",
+          "LV",
+          "NO"
         ],
         "confidencePicks": [
           {
@@ -7285,64 +7289,64 @@
             "confidence": 6
           },
           {
-            "team": null,
+            "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 15
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 12
           },
           {
-            "team": null,
+            "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "ATL",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 7
           },
           {
-            "team": null,
+            "team": "NYJ",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 8
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 9
           },
           {
-            "team": null,
+            "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 10
           },
           {
-            "team": null,
+            "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 4
           },
           {
-            "team": null,
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 3
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 2
           }
         ]
       }
@@ -8612,7 +8616,7 @@
       "created_at": "2026-12-24T16:41:06.752184+00:00",
       "user_id": "010b33f3-9e84-43d0-aef8-a19fc45eb998",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 2,
       "submission_data": {
         "userId": "010b33f3-9e84-43d0-aef8-a19fc45eb998",
         "lastName": "Mulligan",
@@ -8927,7 +8931,7 @@
       "created_at": "2026-12-24T17:22:29.991745+00:00",
       "user_id": "d458d2b0-e441-4e89-8afd-6ae976f652ec",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 2,
       "submission_data": {
         "userId": "d458d2b0-e441-4e89-8afd-6ae976f652ec",
         "lastName": "Misiaszek",
@@ -9010,7 +9014,7 @@
             "confidence": 1
           },
           {
-            "team": "SF",
+            "team": "KC",
             "matchupId": "matchup_14",
             "confidence": 3
           },
@@ -10082,7 +10086,7 @@
       "created_at": "2026-12-24T19:13:49.766657+00:00",
       "user_id": "32476ed6-56bf-40be-89e8-6130d02a324a",
       "week": 16,
-      "times_updated": 0,
+      "times_updated": 3,
       "submission_data": {
         "userId": "32476ed6-56bf-40be-89e8-6130d02a324a",
         "lastName": "Mathias",
@@ -10092,7 +10096,11 @@
         "tiebreaker": 52,
         "survivorPick": null,
         "highFivePicks": [
-          "HOU"
+          "HOU",
+          "CIN",
+          "MIN",
+          "DET",
+          "JAC"
         ],
         "confidencePicks": [
           {
@@ -10116,64 +10124,64 @@
             "confidence": 10
           },
           {
-            "team": null,
+            "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 16
           },
           {
-            "team": null,
+            "team": "PIT",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 3
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 9
           },
           {
-            "team": null,
+            "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 5
           },
           {
-            "team": null,
+            "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 2
           },
           {
-            "team": null,
+            "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 7
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 6
           },
           {
-            "team": null,
+            "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 8
           },
           {
-            "team": null,
+            "team": "KC",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 1
           },
           {
-            "team": null,
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 15
           }
         ]
       }
@@ -10183,7 +10191,7 @@
       "created_at": "2026-12-23T21:51:18.194498+00:00",
       "user_id": "4b5a94b9-f5f5-4f3b-b9b8-d0cdb7d11676",
       "week": 16,
-      "times_updated": 2,
+      "times_updated": 3,
       "submission_data": {
         "userId": "4b5a94b9-f5f5-4f3b-b9b8-d0cdb7d11676",
         "lastName": "Della Penna Sr.",
@@ -10228,27 +10236,27 @@
           {
             "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": 13
+            "confidence": 16
           },
           {
             "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": 8
+            "confidence": 3
           },
           {
             "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": 3
+            "confidence": 10
           },
           {
             "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": 10
+            "confidence": 4
           },
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 4
+            "confidence": 8
           },
           {
             "team": "NYJ",
@@ -10273,7 +10281,7 @@
           {
             "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": 16
+            "confidence": 13
           },
           {
             "team": "NYG",
@@ -10288,16 +10296,22 @@
       "created_at": "2026-12-24T19:23:48.44602+00:00",
       "user_id": "2350b08f-3153-4b61-bc84-607d4d07593c",
       "week": 16,
-      "times_updated": 3,
+      "times_updated": 4,
       "submission_data": {
         "userId": "2350b08f-3153-4b61-bc84-607d4d07593c",
         "lastName": "Fandl",
         "username": "Kellan Fandl",
         "firstName": "Kellan",
-        "marginPick": null,
-        "tiebreaker": null,
+        "marginPick": "DAL",
+        "tiebreaker": 36,
         "survivorPick": null,
-        "highFivePicks": [],
+        "highFivePicks": [
+          "MIN",
+          "NE",
+          "DAL",
+          "DET",
+          "CLE"
+        ],
         "confidencePicks": [
           {
             "team": "HOU",
@@ -10320,64 +10334,64 @@
             "confidence": 4
           },
           {
-            "team": null,
+            "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 5
           },
           {
-            "team": null,
+            "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 6
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 7
           },
           {
-            "team": null,
+            "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 12
           },
           {
-            "team": null,
+            "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 15
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 10
           },
           {
-            "team": null,
+            "team": "TEN",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "KC",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 2
           },
           {
-            "team": null,
+            "team": "DAL",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 1
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 16
           }
         ]
       }
@@ -10597,18 +10611,21 @@
       "created_at": "2026-12-24T15:25:43.901318+00:00",
       "user_id": "c943d3f5-28f9-4069-96e8-96c81b326bf6",
       "week": 16,
-      "times_updated": 3,
+      "times_updated": 5,
       "submission_data": {
         "userId": "c943d3f5-28f9-4069-96e8-96c81b326bf6",
         "lastName": "Jamieson",
         "username": "SPJ",
         "firstName": "Stephen",
-        "marginPick": null,
-        "tiebreaker": null,
+        "marginPick": "NO",
+        "tiebreaker": 42,
         "survivorPick": null,
         "highFivePicks": [
           "CHI",
-          "BUF"
+          "BUF",
+          "CIN",
+          "MIN",
+          "JAC"
         ],
         "confidencePicks": [
           {
@@ -10632,64 +10649,64 @@
             "confidence": 8
           },
           {
-            "team": null,
+            "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 6
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 15
           },
           {
-            "team": null,
+            "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 3
           },
           {
-            "team": null,
+            "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 4
           },
           {
-            "team": null,
+            "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 1
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 12
           },
           {
-            "team": null,
+            "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 10
           },
           {
-            "team": null,
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 16
           },
           {
-            "team": null,
+            "team": "NYG",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 2
           }
         ]
       }
@@ -11959,7 +11976,7 @@
       "created_at": "2026-12-24T22:02:26.637821+00:00",
       "user_id": "e78a0a21-ee7e-48a9-a821-8f0e80a6c65d",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 2,
       "submission_data": {
         "userId": "e78a0a21-ee7e-48a9-a821-8f0e80a6c65d",
         "lastName": "Bolino",
@@ -12002,9 +12019,9 @@
             "confidence": 15
           },
           {
-            "team": "WAS",
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": 5
+            "confidence": 13
           },
           {
             "team": "CAR",
@@ -12014,17 +12031,17 @@
           {
             "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": 2
+            "confidence": 5
           },
           {
             "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": 13
+            "confidence": 2
           },
           {
-            "team": "TB",
+            "team": "ATL",
             "matchupId": "matchup_10",
-            "confidence": 8
+            "confidence": 3
           },
           {
             "team": "NYJ",
@@ -12034,10 +12051,10 @@
           {
             "team": "ARI",
             "matchupId": "matchup_12",
-            "confidence": 14
+            "confidence": 6
           },
           {
-            "team": "LV",
+            "team": "TEN",
             "matchupId": "matchup_13",
             "confidence": 9
           },
@@ -12047,14 +12064,14 @@
             "confidence": 12
           },
           {
-            "team": "DAL",
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": 3
+            "confidence": 14
           },
           {
             "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": 6
+            "confidence": 8
           }
         ]
       }
@@ -12799,16 +12816,22 @@
       "created_at": "2026-12-24T23:19:34.596703+00:00",
       "user_id": "6a68c57d-b139-4658-ba29-840f924e87d1",
       "week": 16,
-      "times_updated": 0,
+      "times_updated": 1,
       "submission_data": {
         "userId": "6a68c57d-b139-4658-ba29-840f924e87d1",
         "lastName": "Panagopoulos",
         "username": "Jetsica",
         "firstName": "Jessica",
-        "marginPick": null,
-        "tiebreaker": null,
+        "marginPick": "CLE",
+        "tiebreaker": 42,
         "survivorPick": null,
-        "highFivePicks": [],
+        "highFivePicks": [
+          "PIT",
+          "CLE",
+          "NYJ",
+          "LV",
+          "SF"
+        ],
         "confidencePicks": [
           {
             "team": "HOU",
@@ -12871,24 +12894,24 @@
             "confidence": 13
           },
           {
-            "team": null,
+            "team": "TEN",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 1
           },
           {
-            "team": null,
+            "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 15
           },
           {
-            "team": null,
+            "team": "NYG",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 16
           }
         ]
       }
@@ -13108,16 +13131,22 @@
       "created_at": "2026-12-24T23:32:29.291282+00:00",
       "user_id": "06914b45-6f70-45bf-adf3-bce100373cf1",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 3,
       "submission_data": {
         "userId": "06914b45-6f70-45bf-adf3-bce100373cf1",
         "lastName": "Van Heemst",
         "username": "NVH",
         "firstName": "Nicholas",
-        "marginPick": null,
-        "tiebreaker": null,
+        "marginPick": "NO",
+        "tiebreaker": 51,
         "survivorPick": null,
-        "highFivePicks": [],
+        "highFivePicks": [
+          "CIN",
+          "WAS",
+          "NO",
+          "NYJ",
+          "DET"
+        ],
         "confidencePicks": [
           {
             "team": "HOU",
@@ -13140,64 +13169,64 @@
             "confidence": 4
           },
           {
-            "team": null,
+            "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 16
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 15
           },
           {
-            "team": null,
+            "team": "PIT",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 3
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 1
           },
           {
-            "team": null,
+            "team": "BAL",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "ATL",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 5
           },
           {
-            "team": null,
+            "team": "NYJ",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "TEN",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 9
           },
           {
-            "team": null,
+            "team": "KC",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 12
           },
           {
-            "team": null,
+            "team": "DAL",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 10
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 2
           }
         ]
       }
@@ -13942,21 +13971,21 @@
       "created_at": "2026-12-25T00:36:09.278408+00:00",
       "user_id": "4943d53f-5a0f-44aa-8532-5a11bac66783",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 3,
       "submission_data": {
         "userId": "4943d53f-5a0f-44aa-8532-5a11bac66783",
         "lastName": "Horn",
         "username": "jrh357",
         "firstName": "John",
-        "marginPick": "NO",
+        "marginPick": "NE",
         "tiebreaker": 44,
         "survivorPick": null,
         "highFivePicks": [
           "NE",
           "DET",
-          "JAC",
           "CIN",
-          "SEA"
+          "SEA",
+          "MIN"
         ],
         "confidencePicks": [
           {
@@ -13982,22 +14011,22 @@
           {
             "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": 6
+            "confidence": 15
           },
           {
-            "team": "WAS",
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": 11
+            "confidence": 16
           },
           {
-            "team": "CAR",
+            "team": "PIT",
             "matchupId": "matchup_7",
-            "confidence": 14
+            "confidence": 4
           },
           {
             "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": 13
+            "confidence": 6
           },
           {
             "team": "CLE",
@@ -14007,37 +14036,37 @@
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 15
+            "confidence": 3
           },
           {
             "team": "NE",
             "matchupId": "matchup_11",
+            "confidence": 13
+          },
+          {
+            "team": "NO",
+            "matchupId": "matchup_12",
             "confidence": 7
           },
           {
-            "team": "ARI",
-            "matchupId": "matchup_12",
-            "confidence": 3
-          },
-          {
-            "team": "TEN",
+            "team": "LV",
             "matchupId": "matchup_13",
             "confidence": 2
           },
           {
             "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": 4
+            "confidence": 11
           },
           {
             "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": 16
+            "confidence": 9
           },
           {
-            "team": "NYG",
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": 9
+            "confidence": 14
           }
         ]
       }
@@ -14362,7 +14391,7 @@
       "created_at": "2026-12-23T03:32:30.167838+00:00",
       "user_id": "11df837b-43d1-4cf9-85d6-e131087454d1",
       "week": 16,
-      "times_updated": 7,
+      "times_updated": 8,
       "submission_data": {
         "userId": "11df837b-43d1-4cf9-85d6-e131087454d1",
         "lastName": "Dellapenna",
@@ -14422,12 +14451,12 @@
           {
             "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": 9
+            "confidence": 2
           },
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 2
+            "confidence": 9
           },
           {
             "team": "NE",
@@ -14442,12 +14471,12 @@
           {
             "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": 12
+            "confidence": 10
           },
           {
             "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": 10
+            "confidence": 12
           },
           {
             "team": "JAC",
@@ -14572,16 +14601,22 @@
       "created_at": "2026-12-25T01:05:09.179806+00:00",
       "user_id": "00481fee-90e5-416d-a51d-6988122500de",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 2,
       "submission_data": {
         "userId": "00481fee-90e5-416d-a51d-6988122500de",
         "lastName": "Fandl",
         "username": "Cfan",
         "firstName": "Chris",
-        "marginPick": null,
-        "tiebreaker": null,
+        "marginPick": "LAC",
+        "tiebreaker": 43,
         "survivorPick": null,
-        "highFivePicks": [],
+        "highFivePicks": [
+          "LAC",
+          "NYJ",
+          "NO",
+          "JAC",
+          "DET"
+        ],
         "confidencePicks": [
           {
             "team": "HOU",
@@ -14604,64 +14639,64 @@
             "confidence": 15
           },
           {
-            "team": null,
+            "team": "IND",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 3
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 4
           },
           {
-            "team": null,
+            "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 12
           },
           {
-            "team": null,
+            "team": "ATL",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 5
           },
           {
-            "team": null,
+            "team": "NYJ",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 10
           },
           {
-            "team": null,
+            "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 9
           },
           {
-            "team": null,
+            "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 8
           },
           {
-            "team": null,
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 7
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 6
           }
         ]
       }
@@ -15091,7 +15126,7 @@
       "created_at": "2026-12-25T00:34:41.984436+00:00",
       "user_id": "2538882d-afba-4b8e-bea1-188b68cd1a4d",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 2,
       "submission_data": {
         "userId": "2538882d-afba-4b8e-bea1-188b68cd1a4d",
         "lastName": "Horn",
@@ -15141,27 +15176,27 @@
           {
             "team": "PIT",
             "matchupId": "matchup_7",
-            "confidence": 4
+            "confidence": 6
           },
           {
             "team": "MIA",
             "matchupId": "matchup_8",
-            "confidence": 6
+            "confidence": 2
           },
           {
             "team": "BAL",
             "matchupId": "matchup_9",
-            "confidence": 5
+            "confidence": 4
           },
           {
             "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 8
+            "confidence": 5
           },
           {
             "team": "NYJ",
             "matchupId": "matchup_11",
-            "confidence": 7
+            "confidence": 9
           },
           {
             "team": "NO",
@@ -15171,7 +15206,7 @@
           {
             "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": 2
+            "confidence": 7
           },
           {
             "team": "SF",
@@ -15181,7 +15216,7 @@
           {
             "team": "DAL",
             "matchupId": "matchup_15",
-            "confidence": 9
+            "confidence": 8
           },
           {
             "team": "DET",
@@ -15616,16 +15651,22 @@
       "created_at": "2026-12-25T01:04:53.247171+00:00",
       "user_id": "f193f228-40a5-4d54-87bf-28b51eeb50f9",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 3,
       "submission_data": {
         "userId": "f193f228-40a5-4d54-87bf-28b51eeb50f9",
         "lastName": "Kast",
         "username": "samkast",
         "firstName": "Samantha",
         "marginPick": "CAR",
-        "tiebreaker": null,
+        "tiebreaker": 44,
         "survivorPick": null,
-        "highFivePicks": [],
+        "highFivePicks": [
+          "CLE",
+          "ATL",
+          "NE",
+          "SF",
+          "DET"
+        ],
         "confidencePicks": [
           {
             "team": "PHI",
@@ -15650,62 +15691,62 @@
           {
             "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 12
           },
           {
-            "team": null,
+            "team": "WAS",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 5
           },
           {
-            "team": null,
+            "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 8
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 10
           },
           {
             "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "ATL",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 16
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 6
           },
           {
-            "team": null,
+            "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 7
           },
           {
-            "team": null,
+            "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 14
           },
           {
             "team": "DAL",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 9
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 15
           }
         ]
       }
@@ -15820,7 +15861,7 @@
       "created_at": "2026-12-24T17:02:45.0677+00:00",
       "user_id": "ad50c309-eaab-4650-8f03-3828d72eac50",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 2,
       "submission_data": {
         "userId": "ad50c309-eaab-4650-8f03-3828d72eac50",
         "lastName": "Backhaus",
@@ -15870,12 +15911,12 @@
           {
             "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": 6
+            "confidence": 2
           },
           {
             "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": 10
+            "confidence": 11
           },
           {
             "team": "BAL",
@@ -15883,14 +15924,14 @@
             "confidence": 7
           },
           {
-            "team": "ATL",
+            "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": 1
+            "confidence": 4
           },
           {
             "team": "NYJ",
             "matchupId": "matchup_11",
-            "confidence": 2
+            "confidence": 1
           },
           {
             "team": "NO",
@@ -15900,17 +15941,17 @@
           {
             "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": 3
+            "confidence": 6
           },
           {
             "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": 4
+            "confidence": 3
           },
           {
             "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": 11
+            "confidence": 10
           },
           {
             "team": "DET",
@@ -16030,16 +16071,22 @@
       "created_at": "2026-12-25T17:34:33.770008+00:00",
       "user_id": "71cab27c-2f20-4ec9-bc0d-fe7d9988b528",
       "week": 16,
-      "times_updated": 0,
+      "times_updated": 3,
       "submission_data": {
         "userId": "71cab27c-2f20-4ec9-bc0d-fe7d9988b528",
         "lastName": "Horn",
         "username": "Kimberlee17",
         "firstName": "Kimberlee",
-        "marginPick": null,
-        "tiebreaker": null,
+        "marginPick": "NO",
+        "tiebreaker": 59,
         "survivorPick": null,
-        "highFivePicks": [],
+        "highFivePicks": [
+          "DET",
+          "JAC",
+          "SF",
+          "LAC",
+          "NYJ"
+        ],
         "confidencePicks": [
           {
             "team": "PHI",
@@ -16067,59 +16114,59 @@
             "confidence": 16
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 14
           },
           {
-            "team": null,
+            "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 6
           },
           {
-            "team": null,
+            "team": "LAC",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "BAL",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 7
           },
           {
-            "team": null,
+            "team": "TB",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 8
           },
           {
-            "team": null,
+            "team": "NYJ",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 5
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 4
           },
           {
-            "team": null,
+            "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 3
           },
           {
-            "team": null,
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 9
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 12
           }
         ]
       }
@@ -16129,7 +16176,7 @@
       "created_at": "2026-12-23T22:15:23.580884+00:00",
       "user_id": "e8b477ea-f364-48ba-9143-c2d7e50e6b75",
       "week": 16,
-      "times_updated": 1,
+      "times_updated": 3,
       "submission_data": {
         "userId": "e8b477ea-f364-48ba-9143-c2d7e50e6b75",
         "lastName": "Fennell",
@@ -16167,64 +16214,64 @@
             "confidence": 3
           },
           {
-            "team": null,
+            "team": "CIN",
             "matchupId": "matchup_5",
-            "confidence": null
+            "confidence": 16
           },
           {
-            "team": null,
+            "team": "MIN",
             "matchupId": "matchup_6",
-            "confidence": null
+            "confidence": 12
           },
           {
-            "team": null,
+            "team": "CAR",
             "matchupId": "matchup_7",
-            "confidence": null
+            "confidence": 9
           },
           {
-            "team": null,
+            "team": "MIA",
             "matchupId": "matchup_8",
-            "confidence": null
+            "confidence": 1
           },
           {
-            "team": null,
+            "team": "CLE",
             "matchupId": "matchup_9",
-            "confidence": null
+            "confidence": 6
           },
           {
-            "team": null,
+            "team": "ATL",
             "matchupId": "matchup_10",
-            "confidence": null
+            "confidence": 2
           },
           {
-            "team": null,
+            "team": "NE",
             "matchupId": "matchup_11",
-            "confidence": null
+            "confidence": 15
           },
           {
-            "team": null,
+            "team": "NO",
             "matchupId": "matchup_12",
-            "confidence": null
+            "confidence": 5
           },
           {
-            "team": null,
+            "team": "LV",
             "matchupId": "matchup_13",
-            "confidence": null
+            "confidence": 11
           },
           {
-            "team": null,
+            "team": "SF",
             "matchupId": "matchup_14",
-            "confidence": null
+            "confidence": 7
           },
           {
-            "team": null,
+            "team": "JAC",
             "matchupId": "matchup_15",
-            "confidence": null
+            "confidence": 13
           },
           {
-            "team": null,
+            "team": "DET",
             "matchupId": "matchup_16",
-            "confidence": null
+            "confidence": 8
           }
         ]
       }
@@ -16281,17 +16328,17 @@
           },
           {
             "matchupId": "matchup_8",
-            "team": "MIA",
+            "team": "LAC",
             "confidence": 8
           },
           {
             "matchupId": "matchup_9",
-            "team": "BAL",
+            "team": "CLE",
             "confidence": 9
           },
           {
             "matchupId": "matchup_10",
-            "team": "TB",
+            "team": "ATL",
             "confidence": 10
           },
           {
@@ -16306,7 +16353,7 @@
           },
           {
             "matchupId": "matchup_13",
-            "team": "LV",
+            "team": "TEN",
             "confidence": 13
           },
           {
@@ -16469,17 +16516,17 @@
           },
           {
             "matchupId": "matchup_5",
-            "team": "CIN",
+            "team": "IND",
             "confidence": 5
           },
           {
             "matchupId": "matchup_6",
-            "team": "WAS",
+            "team": "MIN",
             "confidence": 6
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
@@ -16489,7 +16536,7 @@
           },
           {
             "matchupId": "matchup_9",
-            "team": "BAL",
+            "team": "CLE",
             "confidence": 9
           },
           {
@@ -16531,99 +16578,106 @@
       }
     },
     {
-      "id": -1,
-      "created_at": "N/A",
+      "id": 2717,
+      "created_at": "2026-12-27T17:02:28.50341+00:00",
       "user_id": "caa03219-9e17-48ca-a0a7-c0626760d128",
       "week": 16,
+      "times_updated": 0,
       "submission_data": {
         "userId": "caa03219-9e17-48ca-a0a7-c0626760d128",
+        "lastName": "Meyer",
         "username": "Brmeyer913",
         "firstName": "Brian",
-        "lastName": "Meyer",
-        "tiebreaker": 0,
-        "highFivePicks": [],
-        "marginPick": null,
-        "survivorPick": "",
+        "marginPick": "CLE",
+        "tiebreaker": 47,
+        "survivorPick": null,
+        "highFivePicks": [
+          "LAC",
+          "CLE",
+          "LV",
+          "JAC",
+          "TB"
+        ],
         "confidencePicks": [
           {
-            "matchupId": "matchup_1",
             "team": "PHI",
+            "matchupId": "matchup_1",
             "confidence": 1
           },
           {
-            "matchupId": "matchup_2",
             "team": "CHI",
+            "matchupId": "matchup_2",
             "confidence": 2
           },
           {
-            "matchupId": "matchup_3",
             "team": "DEN",
+            "matchupId": "matchup_3",
             "confidence": 3
           },
           {
-            "matchupId": "matchup_4",
             "team": "LA",
+            "matchupId": "matchup_4",
             "confidence": 4
           },
           {
-            "matchupId": "matchup_5",
             "team": "CIN",
+            "matchupId": "matchup_5",
             "confidence": 5
           },
           {
-            "matchupId": "matchup_6",
             "team": "MIN",
+            "matchupId": "matchup_6",
             "confidence": 6
           },
           {
+            "team": "PIT",
             "matchupId": "matchup_7",
-            "team": "CAR",
-            "confidence": 7
-          },
-          {
-            "matchupId": "matchup_8",
-            "team": "MIA",
-            "confidence": 8
-          },
-          {
-            "matchupId": "matchup_9",
-            "team": "CLE",
-            "confidence": 9
-          },
-          {
-            "matchupId": "matchup_10",
-            "team": "ATL",
-            "confidence": 10
-          },
-          {
-            "matchupId": "matchup_11",
-            "team": "NYJ",
             "confidence": 11
           },
           {
-            "matchupId": "matchup_12",
-            "team": "ARI",
-            "confidence": 12
+            "team": "LAC",
+            "matchupId": "matchup_8",
+            "confidence": 16
           },
           {
-            "matchupId": "matchup_13",
-            "team": "LV",
-            "confidence": 13
-          },
-          {
-            "matchupId": "matchup_14",
-            "team": "SF",
-            "confidence": 14
-          },
-          {
-            "matchupId": "matchup_15",
-            "team": "DAL",
+            "team": "CLE",
+            "matchupId": "matchup_9",
             "confidence": 15
           },
           {
-            "matchupId": "matchup_16",
+            "team": "TB",
+            "matchupId": "matchup_10",
+            "confidence": 14
+          },
+          {
+            "team": "NYJ",
+            "matchupId": "matchup_11",
+            "confidence": 10
+          },
+          {
+            "team": "NO",
+            "matchupId": "matchup_12",
+            "confidence": 12
+          },
+          {
+            "team": "LV",
+            "matchupId": "matchup_13",
+            "confidence": 13
+          },
+          {
+            "team": "KC",
+            "matchupId": "matchup_14",
+            "confidence": 8
+          },
+          {
+            "team": "JAC",
+            "matchupId": "matchup_15",
+            "confidence": 9
+          },
+          {
             "team": "NYG",
-            "confidence": 16
+            "matchupId": "matchup_16",
+            "confidence": 7
           }
         ]
       }
@@ -16905,12 +16959,12 @@
           },
           {
             "matchupId": "matchup_11",
-            "team": "NYJ",
+            "team": "NE",
             "confidence": 11
           },
           {
             "matchupId": "matchup_12",
-            "team": "NO",
+            "team": "ARI",
             "confidence": 12
           },
           {
@@ -16937,15 +16991,120 @@
       }
     },
     {
-      "id": -1,
-      "created_at": "N/A",
+      "id": 2716,
+      "created_at": "2026-12-26T22:46:27.233634+00:00",
       "user_id": "202a3e25-65a2-4d6b-b3ba-4de52599a664",
       "week": 16,
+      "times_updated": 0,
       "submission_data": {
         "userId": "202a3e25-65a2-4d6b-b3ba-4de52599a664",
+        "lastName": "Obernesser",
         "username": "Sue Obie",
         "firstName": "Susan",
-        "lastName": "Obernesser",
+        "marginPick": "CLE",
+        "tiebreaker": 53,
+        "survivorPick": null,
+        "highFivePicks": [
+          "MIN",
+          "CAR",
+          "LAC",
+          "CLE",
+          "TB"
+        ],
+        "confidencePicks": [
+          {
+            "team": "PHI",
+            "matchupId": "matchup_1",
+            "confidence": 1
+          },
+          {
+            "team": "GB",
+            "matchupId": "matchup_2",
+            "confidence": 2
+          },
+          {
+            "team": "DEN",
+            "matchupId": "matchup_3",
+            "confidence": 3
+          },
+          {
+            "team": "SEA",
+            "matchupId": "matchup_4",
+            "confidence": 4
+          },
+          {
+            "team": "IND",
+            "matchupId": "matchup_5",
+            "confidence": 5
+          },
+          {
+            "team": "MIN",
+            "matchupId": "matchup_6",
+            "confidence": 7
+          },
+          {
+            "team": "CAR",
+            "matchupId": "matchup_7",
+            "confidence": 6
+          },
+          {
+            "team": "LAC",
+            "matchupId": "matchup_8",
+            "confidence": 1
+          },
+          {
+            "team": "CLE",
+            "matchupId": "matchup_9",
+            "confidence": 5
+          },
+          {
+            "team": "TB",
+            "matchupId": "matchup_10",
+            "confidence": 4
+          },
+          {
+            "team": "NE",
+            "matchupId": "matchup_11",
+            "confidence": 3
+          },
+          {
+            "team": "ARI",
+            "matchupId": "matchup_12",
+            "confidence": 9
+          },
+          {
+            "team": "LV",
+            "matchupId": "matchup_13",
+            "confidence": 2
+          },
+          {
+            "team": "SF",
+            "matchupId": "matchup_14",
+            "confidence": 8
+          },
+          {
+            "team": "JAC",
+            "matchupId": "matchup_15",
+            "confidence": 16
+          },
+          {
+            "team": "NYG",
+            "matchupId": "matchup_16",
+            "confidence": 13
+          }
+        ]
+      }
+    },
+    {
+      "id": -1,
+      "created_at": "N/A",
+      "user_id": "7dbe1a7f-29ad-4000-b663-b2c7b5cfcb5f",
+      "week": 16,
+      "submission_data": {
+        "userId": "7dbe1a7f-29ad-4000-b663-b2c7b5cfcb5f",
+        "username": "thejdot",
+        "firstName": "Jim",
+        "lastName": "Steets",
         "tiebreaker": 0,
         "highFivePicks": [],
         "marginPick": null,
@@ -16993,12 +17152,12 @@
           },
           {
             "matchupId": "matchup_9",
-            "team": "BAL",
+            "team": "CLE",
             "confidence": 9
           },
           {
             "matchupId": "matchup_10",
-            "team": "TB",
+            "team": "ATL",
             "confidence": 10
           },
           {
@@ -17008,7 +17167,7 @@
           },
           {
             "matchupId": "matchup_12",
-            "team": "NO",
+            "team": "ARI",
             "confidence": 12
           },
           {
@@ -17019,104 +17178,6 @@
           {
             "matchupId": "matchup_14",
             "team": "SF",
-            "confidence": 14
-          },
-          {
-            "matchupId": "matchup_15",
-            "team": "JAC",
-            "confidence": 15
-          },
-          {
-            "matchupId": "matchup_16",
-            "team": "DET",
-            "confidence": 16
-          }
-        ]
-      }
-    },
-    {
-      "id": -1,
-      "created_at": "N/A",
-      "user_id": "7dbe1a7f-29ad-4000-b663-b2c7b5cfcb5f",
-      "week": 16,
-      "submission_data": {
-        "userId": "7dbe1a7f-29ad-4000-b663-b2c7b5cfcb5f",
-        "username": "thejdot",
-        "firstName": "Jim",
-        "lastName": "Steets",
-        "tiebreaker": 0,
-        "highFivePicks": [],
-        "marginPick": null,
-        "survivorPick": "",
-        "confidencePicks": [
-          {
-            "matchupId": "matchup_1",
-            "team": "PHI",
-            "confidence": 1
-          },
-          {
-            "matchupId": "matchup_2",
-            "team": "GB",
-            "confidence": 2
-          },
-          {
-            "matchupId": "matchup_3",
-            "team": "DEN",
-            "confidence": 3
-          },
-          {
-            "matchupId": "matchup_4",
-            "team": "SEA",
-            "confidence": 4
-          },
-          {
-            "matchupId": "matchup_5",
-            "team": "CIN",
-            "confidence": 5
-          },
-          {
-            "matchupId": "matchup_6",
-            "team": "MIN",
-            "confidence": 6
-          },
-          {
-            "matchupId": "matchup_7",
-            "team": "CAR",
-            "confidence": 7
-          },
-          {
-            "matchupId": "matchup_8",
-            "team": "MIA",
-            "confidence": 8
-          },
-          {
-            "matchupId": "matchup_9",
-            "team": "CLE",
-            "confidence": 9
-          },
-          {
-            "matchupId": "matchup_10",
-            "team": "TB",
-            "confidence": 10
-          },
-          {
-            "matchupId": "matchup_11",
-            "team": "NYJ",
-            "confidence": 11
-          },
-          {
-            "matchupId": "matchup_12",
-            "team": "NO",
-            "confidence": 12
-          },
-          {
-            "matchupId": "matchup_13",
-            "team": "LV",
-            "confidence": 13
-          },
-          {
-            "matchupId": "matchup_14",
-            "team": "KC",
             "confidence": 14
           },
           {
@@ -17164,7 +17225,7 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "LA",
+            "team": "SEA",
             "confidence": 4
           },
           {
@@ -17179,7 +17240,7 @@
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
@@ -17199,22 +17260,22 @@
           },
           {
             "matchupId": "matchup_11",
-            "team": "NYJ",
+            "team": "NE",
             "confidence": 11
           },
           {
             "matchupId": "matchup_12",
-            "team": "NO",
+            "team": "ARI",
             "confidence": 12
           },
           {
             "matchupId": "matchup_13",
-            "team": "LV",
+            "team": "TEN",
             "confidence": 13
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -17262,7 +17323,7 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "LA",
+            "team": "SEA",
             "confidence": 4
           },
           {
@@ -17277,7 +17338,7 @@
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
@@ -17287,12 +17348,12 @@
           },
           {
             "matchupId": "matchup_9",
-            "team": "BAL",
+            "team": "CLE",
             "confidence": 9
           },
           {
             "matchupId": "matchup_10",
-            "team": "TB",
+            "team": "ATL",
             "confidence": 10
           },
           {
@@ -17312,7 +17373,7 @@
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -17365,7 +17426,7 @@
           },
           {
             "matchupId": "matchup_5",
-            "team": "CIN",
+            "team": "IND",
             "confidence": 5
           },
           {
@@ -17375,7 +17436,7 @@
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
@@ -17405,12 +17466,12 @@
           },
           {
             "matchupId": "matchup_13",
-            "team": "LV",
+            "team": "TEN",
             "confidence": 13
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -17568,17 +17629,17 @@
           },
           {
             "matchupId": "matchup_5",
-            "team": "IND",
+            "team": "CIN",
             "confidence": 5
           },
           {
             "matchupId": "matchup_6",
-            "team": "MIN",
+            "team": "WAS",
             "confidence": 6
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
@@ -17593,7 +17654,7 @@
           },
           {
             "matchupId": "matchup_10",
-            "team": "TB",
+            "team": "ATL",
             "confidence": 10
           },
           {
@@ -17613,7 +17674,7 @@
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -17661,27 +17722,27 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "SEA",
+            "team": "LA",
             "confidence": 4
           },
           {
             "matchupId": "matchup_5",
-            "team": "CIN",
+            "team": "IND",
             "confidence": 5
           },
           {
             "matchupId": "matchup_6",
-            "team": "WAS",
+            "team": "MIN",
             "confidence": 6
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
             "matchupId": "matchup_8",
-            "team": "LAC",
+            "team": "MIA",
             "confidence": 8
           },
           {
@@ -17691,17 +17752,17 @@
           },
           {
             "matchupId": "matchup_10",
-            "team": "TB",
+            "team": "ATL",
             "confidence": 10
           },
           {
             "matchupId": "matchup_11",
-            "team": "NE",
+            "team": "NYJ",
             "confidence": 11
           },
           {
             "matchupId": "matchup_12",
-            "team": "NO",
+            "team": "ARI",
             "confidence": 12
           },
           {
@@ -17711,7 +17772,7 @@
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -17759,7 +17820,7 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "LA",
+            "team": "SEA",
             "confidence": 4
           },
           {
@@ -17779,27 +17840,27 @@
           },
           {
             "matchupId": "matchup_8",
-            "team": "LAC",
+            "team": "MIA",
             "confidence": 8
           },
           {
             "matchupId": "matchup_9",
-            "team": "CLE",
+            "team": "BAL",
             "confidence": 9
           },
           {
             "matchupId": "matchup_10",
-            "team": "TB",
+            "team": "ATL",
             "confidence": 10
           },
           {
             "matchupId": "matchup_11",
-            "team": "NYJ",
+            "team": "NE",
             "confidence": 11
           },
           {
             "matchupId": "matchup_12",
-            "team": "NO",
+            "team": "ARI",
             "confidence": 12
           },
           {
@@ -17809,7 +17870,7 @@
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -17857,12 +17918,12 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "SEA",
+            "team": "LA",
             "confidence": 4
           },
           {
             "matchupId": "matchup_5",
-            "team": "IND",
+            "team": "CIN",
             "confidence": 5
           },
           {
@@ -17872,37 +17933,37 @@
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
             "matchupId": "matchup_8",
-            "team": "LAC",
+            "team": "MIA",
             "confidence": 8
           },
           {
             "matchupId": "matchup_9",
-            "team": "BAL",
+            "team": "CLE",
             "confidence": 9
           },
           {
             "matchupId": "matchup_10",
-            "team": "TB",
+            "team": "ATL",
             "confidence": 10
           },
           {
             "matchupId": "matchup_11",
-            "team": "NYJ",
+            "team": "NE",
             "confidence": 11
           },
           {
             "matchupId": "matchup_12",
-            "team": "NO",
+            "team": "ARI",
             "confidence": 12
           },
           {
             "matchupId": "matchup_13",
-            "team": "LV",
+            "team": "TEN",
             "confidence": 13
           },
           {
@@ -17955,7 +18016,7 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "LA",
+            "team": "SEA",
             "confidence": 4
           },
           {
@@ -17970,12 +18031,12 @@
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
             "matchupId": "matchup_8",
-            "team": "LAC",
+            "team": "MIA",
             "confidence": 8
           },
           {
@@ -18053,7 +18114,7 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "SEA",
+            "team": "LA",
             "confidence": 4
           },
           {
@@ -18063,7 +18124,7 @@
           },
           {
             "matchupId": "matchup_6",
-            "team": "MIN",
+            "team": "WAS",
             "confidence": 6
           },
           {
@@ -18088,12 +18149,12 @@
           },
           {
             "matchupId": "matchup_11",
-            "team": "NYJ",
+            "team": "NE",
             "confidence": 11
           },
           {
             "matchupId": "matchup_12",
-            "team": "ARI",
+            "team": "NO",
             "confidence": 12
           },
           {
@@ -18103,7 +18164,7 @@
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -18151,12 +18212,12 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "SEA",
+            "team": "LA",
             "confidence": 4
           },
           {
             "matchupId": "matchup_5",
-            "team": "IND",
+            "team": "CIN",
             "confidence": 5
           },
           {
@@ -18166,7 +18227,7 @@
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
@@ -18186,7 +18247,7 @@
           },
           {
             "matchupId": "matchup_11",
-            "team": "NYJ",
+            "team": "NE",
             "confidence": 11
           },
           {
@@ -18196,12 +18257,12 @@
           },
           {
             "matchupId": "matchup_13",
-            "team": "TEN",
+            "team": "LV",
             "confidence": 13
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
@@ -18249,7 +18310,7 @@
           },
           {
             "matchupId": "matchup_4",
-            "team": "SEA",
+            "team": "LA",
             "confidence": 4
           },
           {
@@ -18259,17 +18320,17 @@
           },
           {
             "matchupId": "matchup_6",
-            "team": "WAS",
+            "team": "MIN",
             "confidence": 6
           },
           {
             "matchupId": "matchup_7",
-            "team": "CAR",
+            "team": "PIT",
             "confidence": 7
           },
           {
             "matchupId": "matchup_8",
-            "team": "LAC",
+            "team": "MIA",
             "confidence": 8
           },
           {
@@ -18289,17 +18350,17 @@
           },
           {
             "matchupId": "matchup_12",
-            "team": "NO",
+            "team": "ARI",
             "confidence": 12
           },
           {
             "matchupId": "matchup_13",
-            "team": "LV",
+            "team": "TEN",
             "confidence": 13
           },
           {
             "matchupId": "matchup_14",
-            "team": "KC",
+            "team": "SF",
             "confidence": 14
           },
           {
